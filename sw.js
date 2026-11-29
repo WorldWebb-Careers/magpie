@@ -1,5 +1,5 @@
 // Magpie service worker: caches the app so it opens instantly and works offline.
-const CACHE = "magpie-v1";
+const CACHE = "magpie-v2";
 const SHELL = [
   "./",
   "./index.html",
@@ -12,7 +12,7 @@ const SHELL = [
 ];
 
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)));
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: "reload" })))));
   self.skipWaiting();
 });
 
@@ -28,6 +28,19 @@ self.addEventListener("activate", (e) => {
 self.addEventListener("fetch", (e) => {
   const req = e.request;
   if (req.method !== "GET" || new URL(req.url).origin !== location.origin) return;
+
+  // The daily report: always try for the newest copy, fall back to the last one offline.
+  if (new URL(req.url).pathname.endsWith("/report.json")) {
+    e.respondWith(
+      fetch(req, { cache: "no-store" })
+        .then((res) => {
+          if (res.ok) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put("./report.json", copy)); }
+          return res;
+        })
+        .catch(() => caches.match("./report.json").then((hit) => hit || new Response("", { status: 503 })))
+    );
+    return;
+  }
 
   // Page loads (including shares, which arrive as index.html?url=...):
   // try the network for updates, fall back to the cached page offline.

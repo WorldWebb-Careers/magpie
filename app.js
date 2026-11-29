@@ -23,6 +23,26 @@
     ["blog", /(medium\.com|wordpress\.com|blogspot\.|hashnode|tumblr\.com|\/blog\/|\/blogs\/)/i],
   ];
 
+  // Topic tags: colour + icon, so they can be told apart at a glance.
+  const TI = (d) => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}" class="st" stroke-width="2"/></svg>`;
+  const TOPICS = [
+    { id: "ai", label: "AI", color: "#6D28D9", icon: TI("M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z M19 16l.7 1.8 1.8.7-1.8.7L19 21l-.7-1.8-1.8-.7 1.8-.7z") },
+    { id: "he", label: "HE and Graduates", short: "HE & Grads", color: "#1D4ED8", icon: TI("M2 9l10-5 10 5-10 5z M6 11.5V16c3 2.2 9 2.2 12 0v-4.5 M22 9v5") },
+    { id: "early", label: "Early Careers and Recruitment", short: "Early Careers", color: "#0E7490", icon: TI("M4 20h4v-4h4v-4h4V8h4 M16 4h4v4") },
+    { id: "schools", label: "Schools", color: "#15803D", icon: TI("M3 5h7a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H3z M21 5h-7a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h7z") },
+    { id: "fe", label: "FE", color: "#854D0E", icon: TI("M4 21V9l8-5 8 5v12 M2 21h20 M10 21v-6h4v6") },
+    { id: "skills", label: "Skills", color: "#C2410C", icon: TI("M14.7 6.3a4 4 0 0 0-5.2 5.2L4 17l3 3 5.5-5.5a4 4 0 0 0 5.2-5.2l-2.6 2.6-2.4-.6-.6-2.4z") },
+    { id: "apprenticeships", label: "Apprenticeships", short: "Apprentices", color: "#A21CAF", icon: TI("M3 18h18 M5 18a7 7 0 0 1 14 0 M10 11V7h4v4") },
+    { id: "policy", label: "Policy", color: "#B91C1C", icon: TI("M3 21h18 M4 10h16 M12 3l8 5H4z M6 10v8 M10 10v8 M14 10v8 M18 10v8") },
+    { id: "careers", label: "Careers Sector", short: "Careers", color: "#DB2777", icon: TI("M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M15.5 8.5l-2 5-5 2 2-5z") },
+    { id: "lmi", label: "Labour Market Intelligence", short: "LMI", color: "#475569", icon: TI("M4 20V11 M10 20V5 M16 20v-6 M22 20H2") },
+    { id: "jobs", label: "Jobs", color: "#4D7C0F", icon: TI("M3 8h18v12H3z M9 8V5h6v3 M3 13h18") },
+    { id: "enterprise", label: "Enterprise", color: "#A16207", icon: TI("M9 18h6 M10 21h4 M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z") },
+  ];
+  const topic = (id) => TOPICS.find((t) => t.id === id);
+  const dot = (t, size = "") => `<span class="tdot ${size}" style="background:${t.color}" title="${t.label}">${t.icon}</span>`;
+  const dots = (ids = []) => ids.map(topic).filter(Boolean).map((t) => dot(t)).join("");
+
   const MODES = {
     issue: { name: "Newsletter issue", desc: "Mark items as used, then mark the issue sent", todo: "To use", done: "Used", count: "to use", mark: "Mark as used", unmark: "Mark as to use" },
     read: { name: "Reading list", desc: "Mark items as read", todo: "Unread", done: "Read", count: "unread", mark: "Mark as read", unmark: "Mark as unread" },
@@ -46,19 +66,31 @@
     copy: '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2.5" class="st" stroke-width="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" class="st" stroke-width="2"/></svg>',
     send: '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M4 12l16-8-6 16-3-7-7-1z" class="st" stroke-width="2"/></svg>',
     share: '<svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><circle cx="18" cy="5" r="2.5" class="st" stroke-width="1.9"/><circle cx="6" cy="12" r="2.5" class="st" stroke-width="1.9"/><circle cx="18" cy="19" r="2.5" class="st" stroke-width="1.9"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4" class="st" stroke-width="1.9"/></svg>',
+    refresh: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7 M20 4v7h-7" class="st" stroke-width="2"/></svg>',
     edit: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z" class="st" stroke-width="1.8"/></svg>',
     logo: '<svg viewBox="0 0 100 100" width="34" height="34" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#0b0b0b"/><g transform="translate(5 2)"><g fill="#fff"><path d="M56 55 L89 80 L84 88 L51 62 Z"/><ellipse cx="46" cy="52" rx="19" ry="12.5" transform="rotate(28 46 52)"/><circle cx="32" cy="35" r="10"/><path d="M24 32 L12 36.5 L24 39.5 Z"/></g><path d="M37 41 C49 38 61 44 65 55 C55 54 45 50 37 41 Z" fill="#0b0b0b"/><circle cx="30" cy="33.5" r="1.9" fill="#0b0b0b"/></g></svg>',
   };
 
   // ---------------------------------------------------------------- state
   let db = load();
-  const ui = { q: "", allQ: "", allType: null, tabs: {} };
+  const ui = { q: "", allQ: "", allType: null, allTopic: null, tabs: {}, ctopic: {}, rTopic: null, rSource: "", rLimit: 60 };
+
+  // A scrolling row of topic filter chips, for the topics present in `ids`.
+  function topicChips(ids, active, act) {
+    const present = TOPICS.filter((t) => ids.has(t.id));
+    if (!present.length) return "";
+    return `<div class="chips scroll topics">${present.map((t) => {
+      const on = active === t.id;
+      return `<button class="chip tchip${on ? " on" : ""}" data-act="${act}" data-topic="${t.id}" aria-pressed="${on}" style="${on ? `background:${t.color};border-color:${t.color}` : ""}">${dot(t, "sm")}${esc(t.short || t.label)}</button>`;
+    }).join("")}</div>`;
+  }
 
   function load() {
     let d = null;
     try { d = JSON.parse(localStorage.getItem(KEY)); } catch {}
     if (!d || !Array.isArray(d.items)) d = { v: 1, collections: DEFAULT_COLLECTIONS.map((c) => ({ ...c })), items: [], domainTypes: {} };
     d.domainTypes = d.domainTypes || {};
+    d.handled = d.handled || {}; // report story id -> "kept" | "dismissed"
     return d;
   }
   function save() {
@@ -87,6 +119,7 @@
       return s;
     } catch { return String(raw).trim(); }
   }
+  const siteOf = (it) => it.site || domainOf(it.url);
   function domainOf(url) {
     try { return new URL(url).hostname.replace(/^(www|m|amp)\./, ""); } catch { return ""; }
   }
@@ -180,6 +213,7 @@
     const h = location.hash.slice(1);
     if (h.startsWith("c/") && coll(h.slice(2))) return renderCollection(h.slice(2));
     if (h === "all") return renderAll();
+    if (h === "report") return renderReport();
     renderHome();
   }
   window.addEventListener("hashchange", () => { route(); window.scrollTo(0, 0); });
@@ -190,9 +224,10 @@
     const st = cid ? stateIn(it, cid) : null;
     const done = st === "done" || st === "sent";
     const m = c ? MODES[c.mode] : null;
-    const badges = opts.badges
-      ? `<div class="badges">${Object.keys(it.colls).map((k) => coll(k)).filter(Boolean)
-          .map((k) => `<span>${esc(k.name)}</span>`).join("")}</div>` : "";
+    const collBadges = opts.badges
+      ? Object.keys(it.colls).map((k) => coll(k)).filter(Boolean).map((k) => `<span class="cbadge">${esc(k.name)}</span>`).join("") : "";
+    const tline = (it.topics && it.topics.length) || collBadges
+      ? `<div class="tline">${dots(it.topics)}${collBadges}</div>` : "";
     const check = cid ? `<button class="tick${done ? " on" : ""}" data-act="tick" aria-pressed="${done}" aria-label="${done ? m.unmark : m.mark}" ${st === "sent" ? "disabled" : ""}>${done ? I.check : ""}</button>` : "";
     const when = cid && st !== "todo" && it.colls[cid].at
       ? `${st === "sent" ? "sent" : m.done.toLowerCase()} ${relTime(it.colls[cid].at)}`
@@ -201,10 +236,10 @@
       <article class="row${done ? " done" : ""}${cid ? "" : " no-tick"}" data-id="${it.id}">
         ${check}
         <div class="row-body">
-          <div class="meta"><span class="tag">${esc(typeLabel(it.type)).toUpperCase()}</span><span>${esc(domainOf(it.url))} · ${when}</span></div>
-          <a class="row-title" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title || domainOf(it.url) || it.url)}</a>
+          <div class="meta"><span class="tag">${esc(typeLabel(it.type)).toUpperCase()}</span><span>${esc(siteOf(it))} · ${when}</span></div>
+          <a class="row-title" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title || siteOf(it) || it.url)}</a>
           ${it.note ? `<div class="blurb">“${esc(it.note)}”</div>` : ""}
-          ${badges}
+          ${tline}
         </div>
         <div class="row-side">
           <button class="icon-btn sm" data-act="share" aria-label="Share">${I.share}</button>
@@ -239,6 +274,7 @@
         <div class="section-head"><h2>${results.length} result${results.length === 1 ? "" : "s"}</h2></div>
         <div class="rows">${results.map((it) => rowHTML(it, { badges: true })).join("") || `<p class="empty-line">Nothing matches “${esc(ui.q)}”.</p>`}</div>
       ` : `
+        ${reportBanner()}
         <div class="section-head"><h2>Collections</h2><button class="text-btn dark" data-act="newColl">+ New</button></div>
         <div class="tiles">${db.collections.map(tileHTML).join("")}</div>
         <div class="section-head"><h2>Recently saved</h2>${db.items.length ? `<a class="text-btn dark" href="#all">All items</a>` : ""}</div>
@@ -257,10 +293,11 @@
     });
   }
 
-  function search(q, type) {
+  function search(q, type, topicF) {
     return db.items
       .filter((i) => (!type || i.type === type) &&
-        (!q || [i.title, i.url, i.note, typeLabel(i.type), ...Object.keys(i.colls).map((k) => coll(k)?.name || "")]
+        (!topicF || (i.topics || []).includes(topicF)) &&
+        (!q || [i.title, i.url, i.site, i.note, typeLabel(i.type), ...(i.topics || []).map((t) => topic(t)?.label || ""), ...Object.keys(i.colls).map((k) => coll(k)?.name || "")]
           .join(" ").toLowerCase().includes(q)))
       .sort((a, b) => b.created - a.created);
   }
@@ -273,8 +310,10 @@
     if (c.mode === "issue") tabs.push(["sent", "Sent"]);
     const tab = ui.tabs[cid] && tabs.some((t) => t[0] === ui.tabs[cid]) ? ui.tabs[cid] : "todo";
     const counts = Object.fromEntries(tabs.map(([k]) => [k, itemsIn(cid, k).length]));
-    const list = itemsIn(cid, tab);
-    const total = itemsIn(cid).length;
+    const all = itemsIn(cid);
+    const tf = ui.ctopic[cid] && all.some((i) => (i.topics || []).includes(ui.ctopic[cid])) ? ui.ctopic[cid] : null;
+    const list = itemsIn(cid, tab).filter((i) => !tf || (i.topics || []).includes(tf));
+    const total = all.length;
     const emptyMsg = {
       todo: total ? `Nothing ${m.count} — nice.` : "Nothing here yet. Share a link to Magpie and pick this collection.",
       done: `Items you mark as ${m.done.toLowerCase()} show up here.`,
@@ -295,6 +334,7 @@
         <button class="solid-btn" data-act="copyList">${I.copy} Copy as list</button>
         ${c.mode === "issue" ? `<button class="outline-btn" data-act="sendIssue">${I.send} Mark issue sent</button>` : ""}
       </div>
+      ${topicChips(new Set(all.flatMap((i) => i.topics || [])), tf, "ctopic")}
       <div class="seg" role="tablist">
         ${tabs.map(([k, label]) => `<button role="tab" aria-selected="${k === tab}" data-act="tab" data-tab="${k}">${label}${k !== "sent" ? ` · ${counts[k]}` : ""}</button>`).join("")}
       </div>
@@ -304,7 +344,7 @@
   function renderAll() {
     document.body.dataset.view = "all";
     const q = ui.allQ.trim().toLowerCase();
-    const list = search(q, ui.allType);
+    const list = search(q, ui.allType, ui.allTopic);
     const present = TYPES.filter((t) => db.items.some((i) => i.type === t.id));
     view.innerHTML = `
       <header class="top slim">
@@ -312,6 +352,7 @@
       </header>
       <div class="coll-head"><h1>All items</h1><div class="sub">${db.items.length} saved</div></div>
       <label class="search">${I.search}<input id="allSearch" type="search" placeholder="Search" value="${esc(ui.allQ)}" aria-label="Search all items"></label>
+      ${topicChips(new Set(db.items.flatMap((i) => i.topics || [])), ui.allTopic, "allTopic")}
       ${present.length > 1 ? `<div class="chips scroll">${present.map((t) => `<button class="chip${ui.allType === t.id ? " on" : ""}" data-act="allType" data-type="${t.id}">${t.label}</button>`).join("")}</div>` : ""}
       <div class="rows">${list.map((it) => rowHTML(it, { badges: true })).join("") || `<p class="empty-line">Nothing found.</p>`}</div>`;
     const s = $("allSearch");
@@ -321,6 +362,142 @@
       renderAll();
       const s2 = $("allSearch"); s2.focus(); s2.setSelectionRange(pos, pos);
     });
+  }
+
+  // ---------------------------------------------------------------- the Magpie Report
+  let report = null;        // last fetched report.json
+  let reportState = "idle"; // idle | loading | ready | missing | offline
+
+  async function loadReport() {
+    reportState = report ? "ready" : "loading";
+    try {
+      const res = await fetch("report.json", { cache: "no-store" });
+      if (res.status === 404) { reportState = report ? "ready" : "missing"; return; }
+      if (!res.ok) throw new Error();
+      report = await res.json();
+      reportState = "ready";
+      // Forget kept/dismissed marks for stories that have dropped out of the report.
+      const ids = new Set(report.items.map((i) => i.id));
+      Object.keys(db.handled).forEach((k) => { if (!ids.has(k)) delete db.handled[k]; });
+      save();
+    } catch {
+      reportState = report ? "ready" : "offline";
+    }
+  }
+  const savedUrls = () => new Set(db.items.map((i) => i.url));
+  const freshStories = () => report ? report.items.filter((i) => !db.handled[i.id] && !savedUrls().has(i.url)) : [];
+
+  function clock(ts) {
+    const d = new Date(ts);
+    const today = new Date();
+    const y = new Date(Date.now() - 86400000);
+    const hm = d.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" });
+    if (d.toDateString() === today.toDateString()) return `today ${hm}`;
+    if (d.toDateString() === y.toDateString()) return `yesterday ${hm}`;
+    return d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }) + " " + hm;
+  }
+  function dayLabel(ts) {
+    const d = new Date(ts).toDateString();
+    if (d === new Date().toDateString()) return "Today";
+    if (d === new Date(Date.now() - 86400000).toDateString()) return "Yesterday";
+    return new Date(ts).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" });
+  }
+
+  function reportBanner() {
+    let line = "Your daily round-up · 07:00";
+    let big = "Open the report";
+    if (reportState === "ready") {
+      const n = freshStories().length;
+      big = n ? `${n} new stor${n === 1 ? "y" : "ies"}` : "All caught up";
+      line = `Updated ${clock(report.generated)}`;
+    } else if (reportState === "missing") { big = "First report coming"; line = "It runs every morning at 07:00"; }
+    else if (reportState === "loading") { big = "Loading…"; }
+    return `
+      <a class="report-banner" href="#report">
+        <div><div class="rb-over">The Magpie Report</div><div class="rb-big">${big}</div><div class="rb-line">${line}</div></div>
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 5l7 7-7 7" class="st" stroke-width="2.2"/></svg>
+      </a>`;
+  }
+
+  function storyHTML(st, saved) {
+    const kept = db.handled[st.id] === "kept" || saved.has(st.url);
+    return `
+      <article class="story" data-sid="${esc(st.id)}">
+        <div class="meta"><b class="src">${esc(st.source)}</b><span>${st.site && st.site !== st.source ? esc(st.site) + " · " : ""}${relTime(st.published)}</span></div>
+        <a class="row-title" href="${esc(st.url)}" target="_blank" rel="noopener">${esc(st.title)}</a>
+        ${st.summary ? `<p class="story-sum">${esc(st.summary)}</p>` : ""}
+        <div class="story-foot">
+          <div class="tline">${dots(st.topics)}</div>
+          ${kept
+            ? `<span class="kept">Saved ✓</span>`
+            : `<div class="story-acts"><button class="mini ghost" data-act="dismiss" aria-label="Dismiss">Dismiss</button><button class="mini solid" data-act="keep">Keep</button></div>`}
+        </div>
+      </article>`;
+  }
+
+  function renderReport() {
+    document.body.dataset.view = "report";
+    const head = `
+      <header class="top slim">
+        <button class="icon-btn" data-act="back" aria-label="Back">${I.back}</button>
+        <button class="icon-btn" data-act="refreshReport" aria-label="Check for a new report">${I.refresh}</button>
+      </header>
+      <div class="coll-head"><div class="overline">Every morning at 07:00</div><h1>The Magpie Report</h1>`;
+    if (reportState !== "ready") {
+      const msg = {
+        loading: "Loading the latest report…",
+        missing: "No report yet. It's created each morning at 07:00, or you can run it now from the Actions tab of your GitHub project (Magpie Report → Run workflow).",
+        offline: "Couldn't load the report. Check your connection and try again.",
+        idle: "Loading…",
+      }[reportState];
+      view.innerHTML = `${head}</div><p class="empty-line">${msg}</p>`;
+      return;
+    }
+    const saved = savedUrls();
+    const open = report.items.filter((i) => !db.handled[i.id] || db.handled[i.id] === "kept");
+    const topicsPresent = new Set(open.flatMap((i) => i.topics));
+    const tf = topicsPresent.has(ui.rTopic) ? ui.rTopic : null;
+    const sources = [...new Set(open.map((i) => i.source))].sort();
+    const sf = sources.includes(ui.rSource) ? ui.rSource : "";
+    const list = open.filter((i) => (!tf || i.topics.includes(tf)) && (!sf || i.source === sf));
+    const shown = list.slice(0, ui.rLimit);
+    const newCount = freshStories().length;
+    const dismissed = report.items.filter((i) => db.handled[i.id] === "dismissed").length;
+
+    let lastDay = "";
+    const body = shown.map((st) => {
+      const d = dayLabel(st.published);
+      const h = d !== lastDay ? `<h2 class="day">${d}</h2>` : "";
+      lastDay = d;
+      return h + storyHTML(st, saved);
+    }).join("");
+
+    const working = report.sources.filter((x) => x.ok).length;
+    view.innerHTML = `${head}
+        <div class="sub">Updated ${clock(report.generated)} · ${newCount} new</div>
+      </div>
+      ${topicChips(topicsPresent, tf, "rTopic")}
+      <div class="filter-row">
+        <label class="select"><span class="sr">Source</span>
+          <select id="rSource"><option value="">All sources</option>${sources.map((x) => `<option${x === sf ? " selected" : ""}>${esc(x)}</option>`).join("")}</select>
+        </label>
+        ${dismissed ? `<button class="text-btn" data-act="undismiss">Restore ${dismissed} dismissed</button>` : ""}
+      </div>
+      <div class="stories">${body || `<p class="empty-line">Nothing here${tf || sf ? " for this filter" : ""}.</p>`}</div>
+      ${list.length > shown.length ? `<button class="ghost-btn wide more" data-act="moreStories">Show more (${list.length - shown.length})</button>` : ""}
+      <details class="sources">
+        <summary>${report.sources.length} sources · ${working} working</summary>
+        <ul>${report.sources.map((x) => `<li class="${x.ok ? "ok" : "bad"}"><span>${x.ok ? "✓" : "✗"} ${esc(x.name)}</span><span>${x.ok ? `${x.count} · ${x.via === "google" ? "via Google News" : "feed"}` : "not working"}</span></li>`).join("")}</ul>
+        <p class="muted small">Sources and topic keywords live in <b>sources.json</b> in your GitHub project.</p>
+      </details>`;
+    $("rSource").addEventListener("change", (e) => { ui.rSource = e.target.value; ui.rLimit = 60; renderReport(); });
+  }
+
+  function keepStory(st) {
+    openSheet({ prefill: {
+      url: st.url, title: st.title, site: st.site, topics: st.topics,
+      onSaved: () => { db.handled[st.id] = "kept"; save(); },
+    } });
   }
 
   // ---------------------------------------------------------------- view interactions
@@ -337,6 +514,21 @@
     if (act === "newColl") return openCollForm();
     if (act === "collMenu") return openCollMenu(cid);
     if (act === "tab") { ui.tabs[cid] = b.dataset.tab; return route(); }
+    const story = b.closest(".story");
+    const st = story && report ? report.items.find((x) => x.id === story.dataset.sid) : null;
+    if (act === "keep" && st) return keepStory(st);
+    if (act === "dismiss" && st) {
+      db.handled[st.id] = "dismissed"; save();
+      story.classList.add("gone");
+      setTimeout(renderReport, 180);
+      return;
+    }
+    if (act === "undismiss") { Object.keys(db.handled).forEach((k) => { if (db.handled[k] === "dismissed") delete db.handled[k]; }); save(); return renderReport(); }
+    if (act === "moreStories") { ui.rLimit += 60; return renderReport(); }
+    if (act === "rTopic") { ui.rTopic = ui.rTopic === b.dataset.topic ? null : b.dataset.topic; ui.rLimit = 60; return renderReport(); }
+    if (act === "refreshReport") { await loadReport(); toast(reportState === "ready" ? `Report updated ${clock(report.generated)}` : "No new report yet"); return route(); }
+    if (act === "ctopic") { ui.ctopic[cid] = ui.ctopic[cid] === b.dataset.topic ? null : b.dataset.topic; return route(); }
+    if (act === "allTopic") { ui.allTopic = ui.allTopic === b.dataset.topic ? null : b.dataset.topic; return route(); }
     if (act === "allType") { ui.allType = ui.allType === b.dataset.type ? null : b.dataset.type; return route(); }
     if (act === "copyList") return copyList(cid);
     if (act === "sendIssue") return sendIssue(cid);
@@ -372,7 +564,8 @@
   async function copyList(cid) {
     const c = coll(cid);
     const tab = ui.tabs[cid] || "todo";
-    const list = itemsIn(cid, tab);
+    const tf = ui.ctopic[cid];
+    const list = itemsIn(cid, tab).filter((i) => !tf || (i.topics || []).includes(tf));
     if (!list.length) return toast("Nothing to copy in this tab");
     const text = list.map((i) => [i.title || domainOf(i.url), i.note, i.url].filter(Boolean).join("\n")).join("\n\n");
     try {
@@ -466,6 +659,9 @@
   };
   let editing = null;
   let fColls = new Set();
+  let fTopics = new Set();
+  let fSite = "";
+  let onSaved = null;
   let fType = "news";
   let typeTouched = false;
 
@@ -497,14 +693,28 @@
     }));
   }
 
+  function renderFormTopics() {
+    $("fTopics").replaceChildren(...TOPICS.map((t) => {
+      const on = fTopics.has(t.id);
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "chip tchip" + (on ? " on" : "");
+      b.setAttribute("aria-pressed", on);
+      if (on) { b.style.background = t.color; b.style.borderColor = t.color; }
+      b.innerHTML = `${dot(t, "sm")}${esc(t.short || t.label)}`;
+      b.addEventListener("click", () => { on ? fTopics.delete(t.id) : fTopics.add(t.id); renderFormTopics(); });
+      return b;
+    }));
+  }
+
   function refreshPreview() {
     const u = f.url.value.trim();
-    const d = domainOf(u);
+    const d = (domainOf(u) === "news.google.com" && fSite) || domainOf(u);
     f.domain.textContent = d || "New link";
     f.favicon.textContent = d ? d[0].toUpperCase() : "";
     f.url.hidden = !!(d && !editing && f.url.dataset.lock === "1");
     if (!typeTouched && !editing) {
-      const g = guessType(u);
+      const g = guessType(fSite && domainOf(u) === "news.google.com" ? `https://${fSite}/` : u);
       fType = g.type; f.typeHint.textContent = g.why;
       renderFormTypes();
     }
@@ -520,6 +730,9 @@
     f.title.value = it ? it.title : prefill.title || "";
     f.note.value = it ? it.note || "" : "";
     fColls = new Set(it ? Object.keys(it.colls) : []);
+    fTopics = new Set(it ? it.topics || [] : prefill.topics || []);
+    fSite = it ? it.site || "" : prefill.site || "";
+    onSaved = prefill.onSaved || null;
     typeTouched = !!it;
     fType = it ? it.type : "news";
     f.typeHint.textContent = "";
@@ -527,6 +740,7 @@
     $("newCollToggle").hidden = false;
     refreshPreview();
     renderFormTypes();
+    renderFormTopics();
     renderFormColls();
     openDialog($("sheet"));
     if (!f.url.value) setTimeout(() => f.url.focus(), 80);
@@ -565,13 +779,15 @@
     const colls = {};
     fColls.forEach((id) => { colls[id] = (target && target.colls[id]) || { state: "todo", at: now }; });
 
-    const data = { url, title: f.title.value.trim(), type: fType, note: f.note.value.trim(), colls, updated: now };
+    const data = { url, title: f.title.value.trim(), type: fType, note: f.note.value.trim(), topics: TOPICS.map((t) => t.id).filter((id) => fTopics.has(id)), colls, updated: now };
+    if (fSite && domainOf(url) === "news.google.com") data.site = fSite;
     if (target) Object.assign(target, data);
     else db.items.push({ id: uid(), created: now, ...data });
     if (dupe && editing) db.items = db.items.filter((i) => i.id !== dupe.id);
 
-    const d = domainOf(url);
-    if (d && typeTouched) db.domainTypes[d] = fType; // remember your choice for this site
+    const d = data.site || domainOf(url);
+    if (d && typeTouched && d !== "news.google.com") db.domainTypes[d] = fType; // remember your choice for this site
+    if (onSaved) { onSaved(); onSaved = null; }
 
     save();
     $("sheet").close();
@@ -665,7 +881,8 @@
         const url = normaliseUrl(r.url);
         if (db.items.some((i) => i.id === r.id || i.url === url)) return;
         db.items.push({ id: r.id || uid(), url, title: r.title || "", type: TYPES.some((t) => t.id === r.type) ? r.type : "news",
-          note: r.note || "", colls: r.colls, created: r.created || Date.now(), updated: r.updated || Date.now() });
+          note: r.note || "", topics: Array.isArray(r.topics) ? r.topics.filter(topic) : [], ...(r.site ? { site: r.site } : {}),
+          colls: r.colls, created: r.created || Date.now(), updated: r.updated || Date.now() });
         added++;
       });
       Object.assign(db.domainTypes, data.domainTypes || {});
@@ -678,4 +895,10 @@
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
   route();
   handleShare();
+  // Re-render once the report arrives, unless you're mid-typing in a search box.
+  const quietRoute = () => { if (!view.contains(document.activeElement)) route(); };
+  loadReport().then(quietRoute);
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible") loadReport().then(quietRoute);
+  });
 })();
