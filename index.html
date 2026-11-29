@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Magpie</title>
+  <meta name="theme-color" content="#ffffff">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@700;800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="view"></main>
+
+  <button id="pasteBtn" class="fab" type="button">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 5v14M5 12h14" class="st" stroke-width="2.2"/></svg>
+    Paste link
+  </button>
+
+  <!-- Save / edit sheet -->
+  <dialog id="sheet" class="sheet">
+    <form id="form" autocomplete="off">
+      <div class="handle" aria-hidden="true"></div>
+      <div class="sheet-head">
+        <h2 id="sheetTitle">Save to Magpie</h2>
+        <button type="button" class="text-btn" data-close>Cancel</button>
+      </div>
+
+      <div class="preview">
+        <div class="favicon" id="fFavicon" aria-hidden="true"></div>
+        <div class="preview-body">
+          <span id="fDomain" class="preview-domain"></span>
+          <input id="fUrl" type="url" inputmode="url" placeholder="Paste or type a link" aria-label="Link">
+          <input id="fTitle" type="text" placeholder="Title" aria-label="Title">
+        </div>
+      </div>
+
+      <div class="field">
+        <div class="label">Add to collections</div>
+        <div id="fColls" class="coll-grid"></div>
+        <button type="button" id="newCollToggle" class="text-btn dark">+ New collection</button>
+        <div id="newCollRow" class="inline-new" hidden>
+          <input id="newCollName" type="text" placeholder="Collection name" aria-label="New collection name">
+          <button type="button" id="newCollAdd" class="small-btn">Add</button>
+        </div>
+      </div>
+
+      <div class="field">
+        <div class="label-row"><div class="label">Type</div><div id="typeHint" class="hint"></div></div>
+        <div id="fTypes" class="chips"></div>
+      </div>
+
+      <label class="field">
+        <span class="label">Blurb <em>(optional)</em></span>
+        <textarea id="fNote" rows="2" placeholder="One line on why it matters"></textarea>
+      </label>
+
+      <div class="sheet-actions">
+        <button type="button" id="deleteBtn" class="ghost-btn danger" hidden>Delete</button>
+        <button type="submit" id="saveBtn" class="primary-btn">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Action sheet (menus and confirmations) -->
+  <dialog id="actions" class="sheet">
+    <div class="handle" aria-hidden="true"></div>
+    <h2 id="actTitle" class="act-title"></h2>
+    <p id="actText" class="muted"></p>
+    <div id="actList" class="act-list"></div>
+    <button type="button" class="ghost-btn wide" data-close>Cancel</button>
+  </dialog>
+
+  <!-- New / rename collection -->
+  <dialog id="collForm" class="sheet">
+    <form id="cForm" autocomplete="off">
+      <div class="handle" aria-hidden="true"></div>
+      <div class="sheet-head">
+        <h2 id="cFormTitle">New collection</h2>
+        <button type="button" class="text-btn" data-close>Cancel</button>
+      </div>
+      <label class="field"><span class="label">Name</span><input id="cName" type="text" required placeholder="e.g. Weekend listening"></label>
+      <label class="field"><span class="label">Label above name <em>(optional)</em></span><input id="cGroup" type="text" placeholder="e.g. #TheWeekInCareers"></label>
+      <div class="field">
+        <div class="label">What's it for?</div>
+        <div id="cModes" class="mode-list"></div>
+      </div>
+      <div class="sheet-actions"><button type="submit" class="primary-btn">Save collection</button></div>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
