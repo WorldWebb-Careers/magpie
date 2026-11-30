@@ -423,7 +423,7 @@
     const kept = db.handled[st.id] === "kept" || saved.has(st.url);
     return `
       <article class="story" data-sid="${esc(st.id)}">
-        <div class="meta"><b class="src">${esc(st.source)}</b><span>${st.site && st.site !== st.source ? esc(st.site) + " · " : ""}${relTime(st.published)}</span></div>
+        <div class="meta">${st.rank ? `<span class="rank">${st.rank}</span>` : ""}<b class="src">${esc(st.source)}</b><span>${st.site && st.site !== st.source ? esc(st.site) + " · " : ""}${relTime(st.published)}</span></div>
         <a class="row-title" href="${esc(st.url)}" target="_blank" rel="noopener">${esc(st.title)}</a>
         ${st.summary ? `<p class="story-sum">${esc(st.summary)}</p>` : ""}
         <div class="story-foot">
@@ -464,8 +464,10 @@
     const newCount = freshStories().length;
     const dismissed = report.items.filter((i) => db.handled[i.id] === "dismissed").length;
 
+    // Ranked reports are shown best-first; older reports are grouped by day.
     let lastDay = "";
     const body = shown.map((st) => {
+      if (report.ranked) return storyHTML(st, saved);
       const d = dayLabel(st.published);
       const h = d !== lastDay ? `<h2 class="day">${d}</h2>` : "";
       lastDay = d;
@@ -474,7 +476,7 @@
 
     const working = report.sources.filter((x) => x.ok).length;
     view.innerHTML = `${head}
-        <div class="sub">Updated ${clock(report.generated)} · ${newCount} new</div>
+        <div class="sub">${report.ranked ? `Top ${report.items.length}${report.considered ? ` of ${report.considered}` : ""} · ` : ""}updated ${clock(report.generated)} · ${newCount} new</div>
       </div>
       ${topicChips(topicsPresent, tf, "rTopic")}
       <div class="filter-row">

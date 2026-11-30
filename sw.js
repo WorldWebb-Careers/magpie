@@ -1,5 +1,5 @@
 // Magpie service worker: caches the app so it opens instantly and works offline.
-const CACHE = "magpie-v2";
+const CACHE = "magpie-v3";
 const SHELL = [
   "./",
   "./index.html",

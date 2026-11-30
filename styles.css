@@ -214,3 +214,4 @@ body:not([data-view="home"]) .toast { bottom: calc(24px + env(safe-area-inset-bo
 .sources li span:last-child { color: var(--muted); text-align: right; }
 .sources li.bad span:first-child { color: var(--danger); }
 .small { font-size: 12.5px; margin-top: 10px; }
+.rank { flex: none; min-width: 22px; height: 20px; border-radius: 6px; background: var(--ink); color: var(--paper); font-size: 11px; font-weight: 700; display: inline-grid; place-items: center; padding: 0 5px; }
