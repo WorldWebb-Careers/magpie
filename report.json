@@ -1,66 +1,46 @@
 {
- "generated": "2026-12-15T08:50:01.132Z",
+ "generated": "2026-12-16T07:43:44.311Z",
  "ranked": true,
- "considered": 301,
+ "considered": 345,
  "shortTopics": [
   "fe",
   "careers",
-  "enterprise"
+  "lmi"
  ],
  "items": [
   {
-   "id": "1lwe7z7",
-   "title": "ONS Labour Market December 2026: Pay Growth Slows to 3.4% as ONS Flags Earnings Data Issue",
-   "url": "https://www.fenews.co.uk/fe-voices/ons-labour-market-december-2026-pay-growth-slows-to-3-4-as-ons-flags-earnings-data-issue/",
+   "id": "1smgwc5",
+   "title": "DfE sets out Regional Improvement Plan for Post-16 as Mayors Prepare to Take 16 to 19 Funding",
+   "url": "https://www.fenews.co.uk/fe-voices/dfe-sets-out-regional-improvement-plan-for-post-16-as-mayors-prepare-to-take-16-to-19-funding/",
    "site": "fenews.co.uk",
    "source": "FE News",
    "via": "feed",
-   "published": 1797324570000,
-   "summary": "The latest ONS Labour Market data, covers August to October 2026. The UK unemployment rate fell to 4.7%, and the employment rate rose to 75.3%,… ONS Labour Market December 2026: Pay Growth Slows to 3.4% as ONS Flags Earnings Data Issue was published on FE News by Office for Natio",
+   "published": 1797326847000,
+   "summary": "The Department for Education (DfE) has published new guidance on how it will work with strategic authorities, local authorities, post-16 providers and delivery partners to… DfE sets out Regional Improvement Plan for Post-16 as Mayors Prepare to Take 16 to 19 Funding was published",
    "topics": [
-    "lmi",
-    "jobs"
+    "policy"
    ],
    "rank": 1,
-   "score": 121.5,
+   "score": 103.2,
    "region": "UK",
-   "outlets": 2
+   "outlets": 1
   },
   {
-   "id": "n09erq",
-   "title": "Learning Lessons from International Skills Systems",
-   "url": "https://www.fenews.co.uk/skills/learning-lessons-from-international-skills-systems/",
+   "id": "1hp1ubt",
+   "title": "UK risks falling behind in global AI skills race as hiring practices struggle to keep pace",
+   "url": "https://www.fenews.co.uk/research/uk-risks-falling-behind-in-global-ai-skills-race-as-hiring-practices-struggle-to-keep-pace/",
    "site": "fenews.co.uk",
    "source": "FE News",
    "via": "feed",
-   "published": 1797267371000,
-   "summary": "A new study of how countries across the world track and respond to workforce skills challenges has been published by Skills England. This International Approaches… Learning Lessons from International Skills Systems was published on FE News by Department for Education (DfE)",
+   "published": 1797327585000,
+   "summary": "New Indeed research reveals just 57% of UK employers recognise AI fluency as a fundamental workplace skill, compared with 72% globally, despite AI now featuring… UK risks falling behind in global AI skills race as hiring practices struggle to keep pace was published on FE News by",
    "topics": [
+    "ai",
     "skills",
-    "policy",
     "jobs"
    ],
    "rank": 2,
-   "score": 116.9,
-   "region": "UK",
-   "outlets": 2
-  },
-  {
-   "id": "de3nz",
-   "title": "Skills England identifies ways to improve workforce training",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNkZvME5CRWdZS2drRG9VTjBxTEVfLWNCYWJVbnc3Wlg1dUtGbFBvWkJOb3lUdzFCeHJ6elRic3Y2MHk2WEQtTjFPYlRqSWN4WmpvSE5fMHdDVTFfWVRCQTRCWWRpa0JpNll3cHpTdzZIMG9UdGVPSGEwaVcwblJTaHQtcmVVSC1HalJyMUJEZFN5cG5NUUZTSHlNNA?oc=5",
-   "site": "tradersunion.com",
-   "source": "Traders Union",
-   "via": "google",
-   "published": 1797272513000,
-   "summary": "",
-   "topics": [
-    "skills",
-    "jobs",
-    "policy"
-   ],
-   "rank": 3,
-   "score": 102,
+   "score": 98.3,
    "region": "UK",
    "outlets": 1
   },
@@ -76,23 +56,8 @@
    "topics": [
     "schools"
    ],
-   "rank": 4,
-   "score": 100.9,
-   "region": "UK",
-   "outlets": 1
-  },
-  {
-   "id": "d6jcx0",
-   "title": "Colleges are joining forces to predict which learners need support, and why",
-   "url": "https://www.fenews.co.uk/exclusive/colleges-are-joining-forces-to-predict-which-learners-need-support-and-why/",
-   "site": "fenews.co.uk",
-   "source": "FE News",
-   "via": "feed",
-   "published": 1797310740000,
-   "summary": "From the hardest to help to the most likely to succeed, and no other part of English education teaches a wider range of need. Four… Colleges are joining forces to predict which learners need support, and why was published on FE News by Cognassist",
-   "topics": [],
-   "rank": 5,
-   "score": 96.9,
+   "rank": 3,
+   "score": 91.4,
    "region": "UK",
    "outlets": 1
   },
@@ -109,28 +74,26 @@
     "he",
     "skills"
    ],
-   "rank": 6,
-   "score": 94.7,
+   "rank": 4,
+   "score": 85.1,
    "region": "UK",
    "outlets": 1
   },
   {
-   "id": "1xrwdqa",
-   "title": "The Milburn Report: Employers’ Views on Turning Ambition into Reality",
-   "url": "https://www.fenews.co.uk/exclusive/the-milburn-report-employers-views-on-turning-ambition-into-reality/",
+   "id": "1cqthbh",
+   "title": "Welsh Government budget cuts will shut the door on thousands of young people, warns NTFW",
+   "url": "https://www.fenews.co.uk/skills/welsh-government-budget-cuts-will-shut-the-door-on-thousands-of-young-people-warns-ntfw/",
    "site": "fenews.co.uk",
    "source": "FE News",
    "via": "feed",
-   "published": 1797226740000,
-   "summary": "The Milburn Report has set out an ambitious blueprint for tackling youth unemployment, with recommendations spanning employer incentives, apprenticeships, careers guidance and stronger connections between… The Milburn Report: Employers’ Views on Turning Ambition into Reality was ",
+   "published": 1797328980000,
+   "summary": "Investing in the Workforce Wales NeedsNTFW Budget Impact Assessment 2027-28 Analysis of the Welsh Government’s first Draft Budget shows that thousands of young people in… Welsh Government budget cuts will shut the door on thousands of young people, warns NTFW was published on FE ",
    "topics": [
-    "apprenticeships",
-    "careers",
-    "lmi",
+    "early",
     "jobs"
    ],
-   "rank": 7,
-   "score": 93.4,
+   "rank": 5,
+   "score": 83.5,
    "region": "UK",
    "outlets": 1
   },
@@ -146,62 +109,148 @@
    "topics": [
     "policy"
    ],
-   "rank": 8,
-   "score": 93.1,
+   "rank": 6,
+   "score": 83.4,
    "region": "UK",
    "outlets": 1
   },
   {
-   "id": "1bpwq5l",
-   "title": "UK wage growth grinds to halt and unemployment rises",
-   "url": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
-   "site": "theguardian.com",
-   "source": "The Guardian",
+   "id": "1bzjwh1",
+   "title": "England needs a national Lifelong Learning Strategy to stop inequalities, report warns",
+   "url": "https://www.fenews.co.uk/fe-voices/england-needs-a-national-lifelong-learning-strategy-to-stop-inequalities-report-warns/",
+   "site": "fenews.co.uk",
+   "source": "FE News",
    "via": "feed",
-   "published": 1797323066000,
-   "summary": "Data comes in week Bank of England is expected to raise interest rates to combat rising inflation Business live – latest updates Wage growth after inflation has ground to a halt and unemployment has risen, underlining the tough winter ahead for the UK’s consumers, according to th",
+   "published": 1797292860000,
+   "summary": "A legal right to learn throughout life and a national strategy for adult education are among the key recommendations of a new report warning that… England needs a national Lifelong Learning Strategy to stop inequalities, report warns was published on FE News by WEA",
    "topics": [
-    "lmi"
+    "fe",
+    "skills"
    ],
-   "rank": 9,
-   "score": 92.8,
+   "rank": 7,
+   "score": 81.6,
    "region": "UK",
-   "outlets": 4
+   "outlets": 1
   },
   {
-   "id": "118706o",
-   "title": "UK wage growth slows over autumn",
-   "url": "https://www.ft.com/content/ed44fc87-7f44-49fb-ae80-bea4d91fd530?syn-25a6b1a6=1",
-   "site": "ft.com",
-   "source": "Financial Times",
+   "id": "187owqj",
+   "title": "Beyond the exam hall: restoring trust and educator control in the age of artificial intelligence",
+   "url": "https://www.hepi.ac.uk/2026/12/16/beyond-the-exam-hall-restoring-trust-and-educator-control-in-the-age-of-artificial-intelligence/",
+   "site": "hepi.ac.uk",
+   "source": "HEPI",
    "via": "feed",
-   "published": 1797320376000,
-   "summary": "Labour market snapshot comes ahead of Bank of England interest rate decision this week",
+   "published": 1797402600000,
+   "summary": "This blog was kindly authored by Graeme Kirk, Partnerships Development Lead at Studiosity. It is based on a webinar by HEPI and Studiosity called ‘Using AI to make students smarter’. You can watch a recording of the full event here. Speak to almost any university leader right now",
+   "topics": [
+    "ai",
+    "he"
+   ],
+   "rank": 8,
+   "score": 80.5,
+   "region": "UK",
+   "outlets": 1
+  },
+  {
+   "id": "1qi44eo",
+   "title": "Value of degrees ‘destroyed’ as a third of graduates get a first",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWXBvMlRBM2FTZVhabE83bGVmeTNyTXhscjg3aTZPS3cxaGNVUjhXb0diWFRiT3RIS1JWNWJ4bU42QW9YY2RiZ0lVZHdNd2NSX3RiY28tY2lvcDdsdWJYMDFBV1NSYXdNWlZPYkZNN0lmQ2FERF9zREdoZlplMWVaV01kenNPYUhFLUxYdFd5R1dZeFZCdmVxQk9sUmxUWGdLakF6bw?oc=5",
+   "site": "thetimes.com",
+   "source": "The Times",
+   "via": "google",
+   "published": 1797356728000,
+   "summary": "",
+   "topics": [
+    "he"
+   ],
+   "rank": 9,
+   "score": 80.2,
+   "region": "UK",
+   "outlets": 1
+  },
+  {
+   "id": "16bi10n",
+   "title": "UK wage growth grinds to halt and unemployment rises",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOME5zX1V1Ni1iZVhXR0ZwZVF6czROVUJndmFfOERLaHlPRzdGcnN1X2toUkpNWnBPVHpwUXpoZ0pXR3RUejlwZXBDV0pYeWVRVVZpTDhwSHRzRFRMcU4ydElGVEMtSUNrTUF5MVFpcWI2cE9sRXhmRnoyemhkQnpVekx3VTcwNkZSSi1ER3NBTFREWGlvZXc?oc=5",
+   "site": "theguardian.com",
+   "source": "The Guardian",
+   "via": "google",
+   "published": 1797320100000,
+   "summary": "",
    "topics": [
     "lmi"
    ],
    "rank": 10,
-   "score": 88.5,
+   "score": 79.9,
    "region": "UK",
    "outlets": 4
   },
   {
-   "id": "1hv4uyf",
-   "title": "Thames Water opens applications for 73 graduate and apprenticeship roles",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZGg1VzlBMmZaRzJDZjdrOUNFekFOdEdfSEpuZTBBR3JHM1RYb1V3eFdldDlWcVRZWHUzQlJzMVVfQmxScEFMNm1ua3hSQWRzb2oxN3ZKN0N0NDZTbzVPcGpiZEE4VGMwVW1jZFlzdEFFaEZqSlhTQU1MaWZMX3lkcDNxcUFFY0lvZEhYMVBnaU80dVhzTlhQUTFmcXZSRVNkWWxvQ3Q5RENiZ0IyYXJhX2VfUGZxN0E?oc=5",
-   "site": "watermagazine.co.uk",
-   "source": "Water Magazine",
+   "id": "1ov0txs",
+   "title": "Ofsted at education committee: Live blog",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsX3hMMUJmTFo5QjdrZFNYbGs3dHNjd19zbk83NEZjNHJqSlgxSVJ6TUpJVG1jLTd6dmtGUmVTUU5LWm5Dd3FzRzFQSUxtVkxHVlA2Y1FxVGFhd3BTblFReWpQSTNNZmlxZDdFbU0ycktISGV0?oc=5",
+   "site": "schoolsweek.co.uk",
+   "source": "Schools Week",
    "via": "google",
-   "published": 1797308128000,
+   "published": 1797326285000,
    "summary": "",
    "topics": [
-    "apprenticeships",
-    "he"
+    "schools"
    ],
    "rank": 11,
-   "score": 88.1,
+   "score": 78.7,
    "region": "UK",
-   "outlets": 2
+   "outlets": 1
+  },
+  {
+   "id": "aqurb0",
+   "title": "Mayors to lead local post-16 improvement plans",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mdGFJT0ZhR0ZlLVRERS1kUDYwRl84SzZraHVJZWNVNEg0VDA1dmRyX1RCalUyWnBNNWdBa1N1Y1QwcjF5bDQwbWRkLTVYcTBaUklrWlRWQnpPMzNFaEVqdXZHQzdBWVNrRlRraTlOa3RJam1rLWVZ?oc=5",
+   "site": "feweek.co.uk",
+   "source": "FE Week",
+   "via": "google",
+   "published": 1797340195000,
+   "summary": "",
+   "topics": [
+    "policy"
+   ],
+   "rank": 12,
+   "score": 76.3,
+   "region": "UK",
+   "outlets": 1
+  },
+  {
+   "id": "1ch4wx8",
+   "title": "University spin-outs need a change in culture as well as capital",
+   "url": "https://wonkhe.com/blogs/university-spin-outs-need-a-change-in-culture-as-well-as-capital",
+   "site": "wonkhe.com",
+   "source": "Wonkhe",
+   "via": "feed",
+   "published": 1797381585000,
+   "summary": "Chen Su sets out what the UK can learn from Berkeley about university spin-outs",
+   "topics": [
+    "he"
+   ],
+   "rank": 13,
+   "score": 75.6,
+   "region": "UK",
+   "outlets": 1
+  },
+  {
+   "id": "13fjiax",
+   "title": "Lifelong learning must be at the heart of national renewal",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVk56akdBQzZqZ0FKRXVleGNYbmhXZVZ0V3pjbEtFNUo4UlJkbVlrbzkweUxURXFLTGFRNjFzRVVtYWhLQ3NDdnVLTnNUU0VaLXRZcE4yWjhoaXVBVHV4M0FWV2htNGxUa2oxWGVtR0E1c1drRFlyUkQ2cC1fejB4aDJiVkdLb28?oc=5",
+   "site": "feweek.co.uk",
+   "source": "FE Week",
+   "via": "google",
+   "published": 1797318004000,
+   "summary": "",
+   "topics": [
+    "skills"
+   ],
+   "rank": 14,
+   "score": 73.6,
+   "region": "UK",
+   "outlets": 1
   },
   {
    "id": "uaj5vc",
@@ -215,63 +264,26 @@
    "topics": [
     "he"
    ],
-   "rank": 12,
-   "score": 81.5,
+   "rank": 15,
+   "score": 71.9,
    "region": "UK",
    "outlets": 1
   },
   {
-   "id": "d840dg",
-   "title": "How the National Film and Television School is Helping to Address the Post-Production Skills Gap Through Apprenticeships",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVi1udFBxTUtfN0hTM3M2TW1qT3F6RUp2WGc1QjJEVi1KZmlWX2laNDBxTHRjc2FoMEE4OWx3TW4zb1JGQS1meENyQ0JfOFRYalUzRnNtMjFyQUpWbTd4RGVuX1Y2aElMSEVkcUJYNmZOeFd6bHFDWk9GdkJYWmlxbU1MX0pjdENLQnRpeHhvbGJ0dG9CMnFLN1c1T2dIbElLaEYwbmZYNlBQcFBpRXB6cTUyeXBpeE10WFRKY1doMmctQXdMQ2FKZHlmd0F5X2RURTViRmVpTExJaDh0TlZxWjFRLUVDV012MlJmU2tzRW1McVU?oc=5",
-   "site": "ukscreenalliance.co.uk",
-   "source": "UK Screen Alliance",
+   "id": "16hxcab",
+   "title": "Learning on the job: why young people in Northern Ireland are turning to apprenticeships",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPR0NVMVdncHFxNC1SbVhWdlozMk9ESFgtOW00SjhqQzdJRmYxQkxxdU1IckNWSmdwYmg5OERtN0MtNWFsN0w1WHVwRmZ1ZTNDZE9xY0lmdmpXM1hwYlVHRG5zUndyMnFLTWZGWENqZmhuTERucm1LYWlaSnZpTmFCaU9PeEVFSkdTTXljblJrWndNUFIweFE0cEhJcGJkMTJmSmxNR0s4bFFXUUpxQWdkQUg2dmxkbW5la0dydmFxekpXeFp0QUVpdWxuTTBPOEt3R2JXbXlXSEc1MkJUWjV4NGVnVU5ZVFZ3b3lyUnB1c2NHRDlKaXlBRTZWaUVpYjYybElV?oc=5",
+   "site": "belfasttelegraph.co.uk",
+   "source": "Belfast Telegraph",
    "via": "google",
-   "published": 1797259119000,
-   "summary": "",
-   "topics": [
-    "skills",
-    "schools",
-    "apprenticeships"
-   ],
-   "rank": 13,
-   "score": 80.4,
-   "region": "UK",
-   "outlets": 1
-  },
-  {
-   "id": "mpqaz3",
-   "title": "Student visa decisions need the same scrutiny universities get",
-   "url": "https://wonkhe.com/blogs/student-visa-decisions-need-the-same-scrutiny-universities-get",
-   "site": "wonkhe.com",
-   "source": "Wonkhe",
-   "via": "feed",
-   "published": 1797296262000,
-   "summary": "James Miller asks why visa decision-making is exempt from the accountability the Home Office demands of universities",
-   "topics": [
-    "he"
-   ],
-   "rank": 14,
-   "score": 80.2,
-   "region": "UK",
-   "outlets": 1
-  },
-  {
-   "id": "114vi3d",
-   "title": "'Higher Level Apprenticeships provide an important pathway to rewarding careers, allowing people to earn while they learn and develop the skills employers need'",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQOEFVbzFLMVhZaUotT3M2TU5aR1ZxZGEtTU9ERUN4Y0xmTGVMY1ZwTG85dElOVWRKRU1zTV9DdkhMYzFWTFNzM24yRTRZWHphU29USTFIRGJfbzNncGNzNzBLekhYeEVVU250bXBITTdQeHVPU0ZCRVBBaWw1N0c4dTBMLXd1bzZWam9WdGFyZjhmVXpSTXViZ1V6ZmdhQ1RQcnNQenhpMTk5cFJ2ZktrV1JpSW1aVWJWQWZWUjNZYl9BYzVfRVd0T3otTENNQXBKODdXM3hJZjh6VEhXWjloclNXNkx6Z2UyWm01VzVwZjVLREh2RU90eHlIQmg4RVYtTlFWQVRMTkRqM1dzZS1z?oc=5",
-   "site": "newsletter.co.uk",
-   "source": "Belfast News Letter",
-   "via": "google",
-   "published": 1797256380000,
+   "published": 1797330590000,
    "summary": "",
    "topics": [
     "apprenticeships",
-    "skills",
-    "jobs"
+    "early"
    ],
-   "rank": 15,
-   "score": 80.1,
+   "rank": 16,
+   "score": 71.2,
    "region": "UK",
    "outlets": 1
   },
@@ -289,8 +301,97 @@
     "early",
     "jobs"
    ],
-   "rank": 16,
-   "score": 79.8,
+   "rank": 17,
+   "score": 70.2,
+   "region": "UK",
+   "outlets": 1
+  },
+  {
+   "id": "mpqaz3",
+   "title": "Student visa decisions need the same scrutiny universities get",
+   "url": "https://wonkhe.com/blogs/student-visa-decisions-need-the-same-scrutiny-universities-get",
+   "site": "wonkhe.com",
+   "source": "Wonkhe",
+   "via": "feed",
+   "published": 1797296262000,
+   "summary": "James Miller asks why visa decision-making is exempt from the accountability the Home Office demands of universities",
+   "topics": [
+    "he"
+   ],
+   "rank": 18,
+   "score": 70.1,
+   "region": "UK",
+   "outlets": 1
+  },
+  {
+   "id": "4qs1lk",
+   "title": "Shared apprenticeships can help construction tackle its skills shortage and the Neets crisis",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTnBVMXlwVkdxMl93N1g0c1ZOdmttZmE5Y2h6djVVSlpaZC1MMjhQNzZEckN0dzNHMFRzMmVxU3pVSXZEN19vQXhHck9POVlMNkpyQ1lXd2cycnVxYUs5dWduRG9qVWVZN1gyQU1ITkZ1X2FpY3loenVYdGRsam5xSmx2aUZxWldBMHRIU3JJcFBqckltaVlXWF9JdHpOREdqQkJVR3M2WE91TnFFa1EyUUhmQndWZDc1c3RNS3UtMlp4b1Nhd25hVmw1NkhXSTVyVHdjYnVUSlkzVXc?oc=5",
+   "site": "building.co.uk",
+   "source": "Building",
+   "via": "google",
+   "published": 1797318170000,
+   "summary": "",
+   "topics": [
+    "skills",
+    "apprenticeships"
+   ],
+   "rank": 19,
+   "score": 69.7,
+   "region": "UK",
+   "outlets": 1
+  },
+  {
+   "id": "d840dg",
+   "title": "How the National Film and Television School is Helping to Address the Post-Production Skills Gap Through Apprenticeships",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVi1udFBxTUtfN0hTM3M2TW1qT3F6RUp2WGc1QjJEVi1KZmlWX2laNDBxTHRjc2FoMEE4OWx3TW4zb1JGQS1meENyQ0JfOFRYalUzRnNtMjFyQUpWbTd4RGVuX1Y2aElMSEVkcUJYNmZOeFd6bHFDWk9GdkJYWmlxbU1MX0pjdENLQnRpeHhvbGJ0dG9CMnFLN1c1T2dIbElLaEYwbmZYNlBQcFBpRXB6cTUyeXBpeE10WFRKY1doMmctQXdMQ2FKZHlmd0F5X2RURTViRmVpTExJaDh0TlZxWjFRLUVDV012MlJmU2tzRW1McVU?oc=5",
+   "site": "ukscreenalliance.co.uk",
+   "source": "UK Screen Alliance",
+   "via": "google",
+   "published": 1797259119000,
+   "summary": "",
+   "topics": [
+    "apprenticeships",
+    "schools",
+    "skills"
+   ],
+   "rank": 20,
+   "score": 69.5,
+   "region": "UK",
+   "outlets": 1
+  },
+  {
+   "id": "1wvln0u",
+   "title": "Ofsted chief says it must inspect schools 'without fear or favour' after criticism",
+   "url": "https://www.bbc.co.uk/news/articles/c9j3kdgj7rl8o",
+   "site": "bbc.co.uk",
+   "source": "BBC News",
+   "via": "feed",
+   "published": 1797353326000,
+   "summary": "One head teachers' union says Ofsted needs to \"rebuild trust\" in its new system of inspection.",
+   "topics": [
+    "schools"
+   ],
+   "rank": 21,
+   "score": 68.8,
+   "region": "UK",
+   "outlets": 1
+  },
+  {
+   "id": "ajenpo",
+   "title": "Ofqual: SATs delivery remains at ‘heightened risk’ in 2027",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb1NPMENXQXhNNGc2Z18tOVFTSVZONTlCSW45YUZQN19JbmlyWDJLTEZQdHVKUVhGMnVqdnFfcno0S1J0M1JkdXBnWXRRa2ZzUkRLVkxIRzVBMndCMU8waUV1VGE1TEZXdXJ4a1NfU3pfRzJSazhPMjRsbERmcVF4ejZYX1l4cHJvclE?oc=5",
+   "site": "schoolsweek.co.uk",
+   "source": "Schools Week",
+   "via": "google",
+   "published": 1797345888000,
+   "summary": "",
+   "topics": [
+    "schools",
+    "policy"
+   ],
+   "rank": 22,
+   "score": 67.9,
    "region": "UK",
    "outlets": 1
   },
@@ -307,27 +408,94 @@
     "ai",
     "he"
    ],
-   "rank": 17,
-   "score": 76.7,
+   "rank": 23,
+   "score": 66.6,
    "region": "UK",
    "outlets": 1
   },
   {
-   "id": "1abcui",
-   "title": "Employment scheme cuts would abandon a generation of young people, provider warns",
-   "url": "https://www.bbc.co.uk/news/articles/c6vg27gl0538o",
-   "site": "bbc.co.uk",
-   "source": "BBC News",
-   "via": "feed",
-   "published": 1797176070000,
-   "summary": "The Welsh government is planning to slash funding for youth employment and start-up schemes.",
+   "id": "1wr7tqb",
+   "title": "North Wales graduates secure marine energy internships with Morlais",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZVlRcmhtNjBNUVN2Z09aSm5vSDBXYkFwYUI5by11S0FRZURBZDhpVXdSeVNaSzk1bE5RQTkzQXpmZUZ1aFBZTks0M2JiLTA5cEZ4ckVoX0hoSy1abllFTUtxdTJuMkNuYWxadlhiOTJfR213Vk1tQmxkUUpsU3hmVm1MaFF4WWtzV0ZGSkdwc0MxVkhuWUh5MlhpcUx0V3lFc1pIRmNaNkdoMVBNRHc?oc=5",
+   "site": "herald.wales",
+   "source": "Herald.Wales",
+   "via": "google",
+   "published": 1797331354000,
+   "summary": "",
    "topics": [
     "early",
-    "jobs",
-    "enterprise"
+    "he"
    ],
-   "rank": 18,
-   "score": 76.4,
+   "rank": 24,
+   "score": 66.2,
+   "region": "UK",
+   "outlets": 1
+  },
+  {
+   "id": "1hxu9x9",
+   "title": "Gilbert review: A full timeline of how SATs failures unfolded",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSFRMQ1FpRkdibU9VR1pPMkpVdTNuTjFPc2Y0eTJxa21XX0dXa3RweVpQS01Od3pRMmgxYlpreWpjbGcyb1hqUDdfNWJpNGVwSUVkUHcxbjJTd2c0UDlJb2EwZDRZX1d4ZC05aXVsUjdjN19SWlhMSmltV2FOM2FVOFF3QWdzNERWZzZ2STVCaGE?oc=5",
+   "site": "schoolsweek.co.uk",
+   "source": "Schools Week",
+   "via": "google",
+   "published": 1797352570000,
+   "summary": "",
+   "topics": [
+    "schools"
+   ],
+   "rank": 25,
+   "score": 65.7,
+   "region": "UK",
+   "outlets": 1
+  },
+  {
+   "id": "1wcmmfi",
+   "title": "‘Highly unusual’: Leaders’ union to strike over Catholic mega-MAT",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQnlHOGlyd0k0dkxWZDNTeE11WWM1TzBSYklzVkFHRVZJSWdPbW9WdkZlLUdZQzhJOW9EclBTNDk4T1d3UGNBMVdRMWZjVnN2ZFVHZWUxYTE2QWlweGNraWtMXy1hcEVRenZfM09JOTRDanJRbFVsWnhMWVVXZVVzdEFTM3ZkQ2swaU1HWmFsS2lYZw?oc=5",
+   "site": "schoolsweek.co.uk",
+   "source": "Schools Week",
+   "via": "google",
+   "published": 1797352380000,
+   "summary": "",
+   "topics": [
+    "schools"
+   ],
+   "rank": 26,
+   "score": 65.7,
+   "region": "UK",
+   "outlets": 1
+  },
+  {
+   "id": "308r5i",
+   "title": "College must set out risks to qualifications reform rollout",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeUg0Vm4ya2EzU19NdndMR3ZIaGNHTTV4ZnBkQ0F6LWE3ZnhzOEh1UVBaTllhZThiZXhuX1JWQURKeElYZHZIUTNjQVlNMWFIQmxWcFJDT29iVmFoNVBuYmdTRE5GMFd2TU1GUUVaSThvV2FEUktWVXZjc3ExQlZIUHJzWTkwY1Vt?oc=5",
+   "site": "feweek.co.uk",
+   "source": "FE Week",
+   "via": "google",
+   "published": 1797267460000,
+   "summary": "",
+   "topics": [
+    "policy"
+   ],
+   "rank": 27,
+   "score": 64.6,
+   "region": "UK",
+   "outlets": 1
+  },
+  {
+   "id": "57z7c7",
+   "title": "UK universities compare China strategies at CBBC higher education conference",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbDNuRE5vVEs2Rnc3WjRYaW5pbW5GdFBFZ0xXUlB6eS16aWtBR3VqdmxaelVtLWkxRVFOd0MzakFNSTI5VDBZQ2ZrY0dGdUp2blFERFI2c2JkMXBaZXlxM2RDWnRyMGE5MEVmcnJPVVdMc281cmJOZGp2aWdJdzZvZlBoS3VPd0RJUVlBRkE1SFlQWlYzZUQ4bmNycXFmcUNfUkE?oc=5",
+   "site": "thepienews.com",
+   "source": "The PIE News",
+   "via": "google",
+   "published": 1797353104000,
+   "summary": "",
+   "topics": [
+    "he"
+   ],
+   "rank": 28,
+   "score": 63.8,
    "region": "UK",
    "outlets": 1
   },
@@ -343,43 +511,72 @@
    "topics": [
     "schools"
    ],
-   "rank": 19,
-   "score": 73.1,
+   "rank": 29,
+   "score": 61.9,
    "region": "UK",
    "outlets": 1
   },
   {
-   "id": "15j7ky9",
-   "title": "Schools will need to fund their own ways of keeping mobiles out of reach of pupils during school hours, the government has confirmed. 📱❌ Earlier this year the Department for Education (DfE) called on schools to operate as 'mobile phone-free by default', but did not explicitly set out how they should enforce the ban. It did say, however, that new strengthened guidance will be coming next year, with new rules to ensure that phones are inaccessible to pupils. 🏫 Some schools already use lockable pouches or secure storage for pupils’ phones, while others collect them at the start of the day or prohibit their students from taking phones on site altogether. These measures inevitably cost money and headteachers and union bosses said schools would 'need access to additional funding and support'. But now the DfE has confirmed there are 'no current plans' for such and 'schools are expected to fund out of school budgets'. A number of schools across Greater Manchester already use Yondr pouch",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQejQxa0g3R296Y21yNGFrVzZmVXhzSUZmYlNpb2FDS1hwN1RldlZoTHdBaXZwODJNZnpFZTBwaEhfOWpWeWRRcWpfajVPZzBzVkNXek10cjRvNTdobjUzNWRfV1hpYXN4bWVJd3Z5WXhnR2x4NGF4dlNKbzJZS2VJQnZpaTZ4djNWa3RJQjI2ZnhBcHd5dEZZSmlJb2EyRGVNcHBmUGN5ZEFhUmlKMDh3Zm50S0FOZkY4WmlNcXNJRldZRUwtT2ZYOURrWXRJb0xKaEtDQU5KQU5lenlrYTV5bjBBWjR0dw?oc=5",
-   "site": "facebook.com",
-   "source": "Facebook",
-   "via": "google",
-   "published": 1797243487000,
-   "summary": "",
-   "topics": [
-    "schools",
-    "policy"
-   ],
-   "rank": 20,
-   "score": 71.6,
-   "region": "UK",
-   "outlets": 1
-  },
-  {
-   "id": "r9xkwj",
-   "title": "A Collaborative Student Art Exhibition That Brought 12 Schools Together",
-   "url": "https://www.nytimes.com/2026/12/14/learning/a-collaborative-student-art-exhibition-that-brought-12-schools-together.html",
-   "site": "nytimes.com",
-   "source": "The New York Times",
+   "id": "1rclbl1",
+   "title": "HESA Student data, 2025-26",
+   "url": "https://wonkhe.com/blogs/hesa-student-data-2025-26",
+   "site": "wonkhe.com",
+   "source": "Wonkhe",
    "via": "feed",
-   "published": 1797291771000,
-   "summary": "Inspired by our annual Coming of Age contest, a cohort of New England schools hosted a student-curated exhibit of work that addressed the question, “What’s it like to be a teenager in 2026?”",
+   "published": 1797380581000,
+   "summary": "An unseasonably early start to HESA Spring sees the release of open student data covering international recruitment, subject coverage, and accommodation needs. DK has the charts",
+   "topics": [
+    "early"
+   ],
+   "rank": 30,
+   "score": 61.9,
+   "region": "UK",
+   "outlets": 1
+  },
+  {
+   "id": "1j5ruff",
+   "title": "Birmingham college principal to retire after 20 years at the helm",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZmVBYl92OV9HTzduWVB2TnN1ZEprSERwRC1RV2o0OWoxTHJWc1hCV1VpNzNDSlFjX3ZJX3FNaFc5SzVaNVNyRlRhV2dJSHZRVTV1YU05R2RGanYwbHZ5QlNWdXowWmhOQTZrOUZrcjBWa1d6dHZlcFV3VmdZYzlITkdfdllQRmpkMTFDdEFsWDA?oc=5",
+   "site": "feweek.co.uk",
+   "source": "FE Week",
+   "via": "google",
+   "published": 1797275498000,
+   "summary": "",
+   "topics": [],
+   "rank": 31,
+   "score": 57.7,
+   "region": "UK",
+   "outlets": 1
+  },
+  {
+   "id": "f1i031",
+   "title": "Mass. public schools have 20,000 fewer students this year as a decade-long decline accelerates",
+   "url": "https://www.bostonglobe.com/2026/12/15/metro/massachusetts-school-enrollment-decline/",
+   "site": "bostonglobe.com",
+   "source": "The Boston Globe",
+   "via": "feed",
+   "published": 1797366027000,
+   "summary": "It’s the first time that the state has had fewer 900,000 students in its public schools since 1995.",
    "topics": [
     "schools"
    ],
-   "rank": 21,
-   "score": 71.2,
+   "rank": 32,
+   "score": 56.3,
+   "region": "US",
+   "outlets": 1
+  },
+  {
+   "id": "1hcvac0",
+   "title": "Student fundraisers scoop top prizes at Good for Me Good for FE awards",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTnpyQ3hJbHk3N3YxdmVMNHZOUDlDUmZSRDl2enNLV1hpQUV2QlZLUWxVb3lzREdNVHdOX2NkRm1VMEJjQzF2MTlad3ViMURwLXpLRmIzUzlub0sxSEg0MWlpUEZydUc2bGFlSU1rcm5uYzFVbGpYV1ltbDlUdlRMVHZLMGU3WVhsbXNLaU1GbjN4bEZCMmc4?oc=5",
+   "site": "feweek.co.uk",
+   "source": "FE Week",
+   "via": "google",
+   "published": 1797264391000,
+   "summary": "",
+   "topics": [],
+   "rank": 33,
+   "score": 56.2,
    "region": "UK",
    "outlets": 1
   },
@@ -396,8 +593,8 @@
     "ai",
     "he"
    ],
-   "rank": 22,
-   "score": 65.3,
+   "rank": 34,
+   "score": 53.9,
    "region": "UK",
    "outlets": 1
   },
@@ -413,8 +610,8 @@
    "topics": [
     "ai"
    ],
-   "rank": 23,
-   "score": 64.5,
+   "rank": 35,
+   "score": 53.1,
    "region": "UK",
    "outlets": 1
   },
@@ -430,273 +627,183 @@
    "topics": [
     "he"
    ],
-   "rank": 24,
-   "score": 63.6,
+   "rank": 36,
+   "score": 52.1,
    "region": "UK",
    "outlets": 1
   },
   {
-   "id": "1yt6y4z",
-   "title": "‘A different way of connecting’: young people lead the boom in board games",
-   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/14/young-people-boom-board-games",
-   "site": "theguardian.com",
-   "source": "The Guardian",
-   "via": "feed",
-   "published": 1797231629000,
-   "summary": "From reconnecting with family to playing competitively, young adults share why they love tabletop gaming It was during a stay in a remote Airbnb in Wales that Molly Dainty, 26, from Brentwood, rediscovered her childhood love of board games. She and her partner had decided to have",
-   "topics": [
-    "early"
-   ],
-   "rank": 25,
-   "score": 63.1,
-   "region": "UK",
-   "outlets": 1
-  },
-  {
-   "id": "ql37az",
-   "title": "A government ready to lead needs a sector ready to let it",
-   "url": "https://wonkhe.com/blogs/a-government-ready-to-lead-needs-a-sector-ready-to-let-it",
-   "site": "wonkhe.com",
-   "source": "Wonkhe",
-   "via": "feed",
-   "published": 1797233400000,
-   "summary": "Ministers will lead opinion on the BBC and social care – Jim Dickinson sets out the sacred cows universities must give up for the same treatment",
-   "topics": [
-    "he"
-   ],
-   "rank": 26,
-   "score": 62.8,
-   "region": "UK",
-   "outlets": 1
-  },
-  {
-   "id": "omauvh",
-   "title": "New workers’ rights lead to Christmas job cuts",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONXJfV3JkVjBtVUM3UzdGZGhWTGpwZGR2ZXJGRklxUjFkeEI1WFNRN1FWd0poR0Q2ZXhXbHVKQXFmRktRaVpEOG00ZEJxeVJkVzROaWZETHdqY1lHc2ttOXZkSHR2ZkFSRGUyUjBpdHdHZ3dWOHEwVEk3SDVzV3dVcnV5bXRQTnUzVnVqb25haVJZRHIzU2hPNm5HU05icmw0R0toOXFVbGlZUlE?oc=5",
-   "site": "thetimes.com",
-   "source": "The Times",
+   "id": "e7r5xh",
+   "title": "ANS Academy targets wider workforce with new AI & Automation apprenticeship",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaGtWazF3RTU4N3VHakV4TEVKNDRyaG5zeDlBeW9WQzNCSnVoVThDR0xBZ2RaSERUNUlWMXBIVEN3a1Jubk1NQ2xLS2VSTXlLVXc2YkNEMnhWMEc5OW9LQ1BBR2NEMTVZZ2IwZWNGbmxhaWNWQW93cHNFSmFESGRERkh2ZDh0czlOenk2WUUydTV0bHJNT0pPNG55RDhFSTQyaXZZSmREVWJCbjAtQmoycg?oc=5",
+   "site": "prolificnorth.co.uk",
+   "source": "Prolific North",
    "via": "google",
-   "published": 1797192900000,
+   "published": 1797344404000,
    "summary": "",
    "topics": [
-    "jobs"
-   ],
-   "rank": 27,
-   "score": 60.7,
-   "region": "UK",
-   "outlets": 1
-  },
-  {
-   "id": "1op76zd",
-   "title": "Boston Public Schools to turn off AI summaries, AI mode on student Google accounts",
-   "url": "https://www.bostonglobe.com/2026/12/15/metro/boston-public-schools-ai-tools-shut-off/",
-   "site": "bostonglobe.com",
-   "source": "The Boston Globe",
-   "via": "feed",
-   "published": 1797311354000,
-   "summary": "Starting Thursday, Dec. 17, the features will be turned off, the district said in an email sent to parents Monday.",
-   "topics": [
+    "apprenticeships",
     "ai",
-    "schools"
-   ],
-   "rank": 28,
-   "score": 59.5,
-   "region": "US",
-   "outlets": 1
-  },
-  {
-   "id": "kt7lh2",
-   "title": "ONS: British workers see wages rise by 3.5% as employment figures offer hope for 2027",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON3N0enA0bzdTc2diWVkzYktkOUc3QU53eUpXdlVPZ2NGQkVjbWExRWhiam9LSmR6QnRkYkdScGU5TlBxUFoxdnJBbUZwa0xXM2tYNUFNV3BFb3BBWXpQeHJFd3dhMGdBd3drMmw4Y2dVY05nX2huZXNCZ0JzU0x1ZnJTOFpKcFRzRmtEbTJsRzg3SmlESnR4V0hlcWRkckFVZFVkRHRqd01xdnpjSDJGbktoaXh6bEpxdDNtQkhqM1c5M1NSU1E?oc=5",
-   "site": "theworkersunion.com",
-   "source": "The Workers Union",
-   "via": "google",
-   "published": 1797315379000,
-   "summary": "",
-   "topics": [
-    "lmi",
     "jobs"
    ],
-   "rank": 29,
-   "score": 49.9,
+   "rank": 37,
+   "score": 48.8,
    "region": "UK",
    "outlets": 1
   },
   {
-   "id": "2ar386",
-   "title": "Using AI to foster productive struggle in technical education",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOHRheURWbGhnR3hMaUFYZXdBN181TzZsRlF1RnlKZkdINzVfX1J0OU5SM1lJWW9PSTdLcnI0SFg5WjJDMThrbHFsdzJ2LVdPMU1SUjl5eTc2WjNJV0V3OFAwcHJrZWJHT3prdEJFVm03R185eVVWdUcxeWp0dVNZSmtKdDZncm9lV3cxUjNRYkdKckxmTlI3YnFUYUNmR3lN?oc=5",
-   "site": "timeshighereducation.com",
-   "source": "Times Higher Education",
+   "id": "13lkzyp",
+   "title": "- FE Week",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE52d1k3UVczMVdwWTN4RTdjOFFwRm1TZjRTZWtSSlh4YzlYZWVUMkZhZGxrdWtQN0hqc1dZNmtjeEo0TUNSY3c?oc=5",
+   "site": "feweek.co.uk",
+   "source": "FE Week",
    "via": "google",
-   "published": 1797293303000,
+   "published": 1797358590000,
    "summary": "",
-   "topics": [
-    "he",
-    "ai"
-   ],
-   "rank": 30,
-   "score": 49.4,
+   "topics": [],
+   "rank": 38,
+   "score": 48.4,
    "region": "UK",
    "outlets": 1
   },
   {
-   "id": "3zttfg",
-   "title": "Andrew Ranger MP on concerns over cuts to youth employment funding",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOblkxWjcxYnF2clYtajNYdGZvSkVzcEdBdUhBbUVPalhJZUNRUEFjVHpTclhHVjdIWFNGTVZZN0J6bTU2dVNONGk0YlNvajQtRFRxOTdXd0d5QXREV0djb3JUT05IQksyTlVnYmFhZHcyYzQ0U0UwNTctRDZkUE5ocklKOWFwbFNGem9JVVZSbkJPdXp0N1RiaDBB?oc=5",
-   "site": "leaderlive.co.uk",
-   "source": "Wrexham and Flintshire News, Sport, Events | The Leader",
-   "via": "google",
-   "published": 1797246000000,
-   "summary": "",
-   "topics": [
-    "enterprise",
-    "early",
-    "jobs"
-   ],
-   "rank": 31,
-   "score": 46.9,
-   "region": "UK",
-   "outlets": 1
-  },
-  {
-   "id": "qjfjnm",
-   "title": "Burnham will take us from neoliberalism to total dystopia if he ignores AI’s conquest of the world of work",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/14/ai-jobs-unemployment-labour-andy-burnham-tech-tax",
-   "site": "theguardian.com",
-   "source": "The Guardian",
+   "id": "1591j69",
+   "title": "Making Tax Digital is making life difficult for the self-employed",
+   "url": "https://www.ft.com/content/ab78ad63-3078-4e6b-a061-123d05361868",
+   "site": "ft.com",
+   "source": "Financial Times",
    "via": "feed",
-   "published": 1797271989000,
-   "summary": "Youngsters are being frozen out of the job market. Yet the party of organised labour is doing precious little to help them Imagine a future where a lone entrepreneur can make billions without ever employing another fellow human, by controlling swarms of AI agents. Or if that’s no",
+   "published": 1797397214000,
+   "summary": "HMRC’s new quarterly reporting requirement is a major hassle — and this may prove its undoing",
    "topics": [
-    "ai",
-    "lmi",
     "enterprise"
    ],
-   "rank": 32,
-   "score": 46.4,
-   "region": "UK",
-   "outlets": 1
-  },
-  {
-   "id": "13lq97a",
-   "title": "UK real wages fall as small firms cut vacancies",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91NnBJc3NwcUhVWWhCaXIyRVA4UGV1OGdMSTk4WkZ2eER5ZE5la2pIS3BnNlJ6MzRiQXQ4VklqZnRiaXVHaFo1TXhPWVZkbzRwQUZUSlhXYnNULVZTeG40djYyTkhPNHk0SnpYNFVBZHdkU1ZNWEZNSVBBYVhTQQ?oc=5",
-   "site": "ceo.com.pl",
-   "source": "CEO Magazyn",
-   "via": "google",
-   "published": 1797323870000,
-   "summary": "",
-   "topics": [
-    "lmi"
-   ],
-   "rank": 33,
+   "rank": 39,
    "score": 45.9,
    "region": "UK",
    "outlets": 1
   },
   {
-   "id": "1kgrc99",
-   "title": "The end of primary school brings home the hardest lesson of parenting: you don’t get to do it all again",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/15/the-end-of-primary-school-brings-home-the-hardest-lesson-of-parenting-you-dont-get-to-do-it-all-again",
-   "site": "theguardian.com",
-   "source": "The Guardian",
+   "id": "14lv7io",
+   "title": "How to Help Students Fall in Love With Reading",
+   "url": "https://www.nytimes.com/2026/12/15/opinion/editorials/communities-fund-reading-first-book.html",
+   "site": "nytimes.com",
+   "source": "The New York Times",
    "via": "feed",
-   "published": 1797299431000,
-   "summary": "As our 11-year-old dons her uniform for the last time, I won’t miss the WhatsApp groups and school lunches but I will miss the possibilities they brought This week, our 11-year-old will don her school uniform for the last time and run into the waves at Cottesloe Beach. It’s a rit",
+   "published": 1797328862000,
+   "summary": "To make a meaningful contribution to our nation’s young people, we encourage you to donate to First Book.",
    "topics": [
-    "schools"
+    "early"
    ],
-   "rank": 34,
-   "score": 45.6,
+   "rank": 40,
+   "score": 45,
+   "region": "US",
+   "outlets": 1
+  },
+  {
+   "id": "1rbie19",
+   "title": "Britain’s AI start-up Nscale ends US reverse takeover talks",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPblVfWUtVZjZrREdHNzd0YXZMNzB4NkZDcUFwd3RZUXdGTVVXMHN3RVpCblRNQXpqY3lINjRsSTltNlNRdUtWcXJHS0lYSmpaaWl6MmY5alFLTHJjcWt1bWNNZWxNdVY0NUc2eVcxTm5yTjMxSWFLcElUQnVuanlOZXRsOGNrZnBNOURWbVlaUC1yYzBycVF5ZjNXa2hzOWI2ZFJ3UGhaaUhmNXp5aV9SZEZmbF9vT2Y2RExwQVctcTRTdw?oc=5",
+   "site": "thetimes.com",
+   "source": "The Times",
+   "via": "google",
+   "published": 1797353566000,
+   "summary": "",
+   "topics": [
+    "ai",
+    "enterprise"
+   ],
+   "rank": 41,
+   "score": 43.8,
    "region": "UK",
    "outlets": 1
   },
   {
-   "id": "11hhtly",
-   "title": "Burnham’s devolution plan will be undermined by lack of local skills, warns business",
-   "url": "https://www.ft.com/content/63b71a67-05fb-4e45-a589-b53c3253a746?syn-25a6b1a6=1",
+   "id": "nnwukr",
+   "title": "UK’s temporary workforce edges up, but overall job vacancies tumble",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVDFNR2RrOUg4WW9INU5OQnJNR1ZvSjFGclliWWJXbGQzLVpJeDJLdTVxWW9ncVJfazVqekpNTFg4UktJdXI5RTRXaS1SSm16eXpXeUF2ZlNwM0pheTlvQVUxME50Mlg4TlBsd2FZdnNyYklkYWFpTXlfSnpaYV9KNWctZU53RUdVOTJqVWFZcjVJRHpQQ3RrekpkQmRCQm1pRTRIbm5HMlJMYUtRdkNrTmZKZXY2WHdqWUlET1h3?oc=5",
+   "site": "staffingindustry.com",
+   "source": "Staffing Industry Analysts",
+   "via": "google",
+   "published": 1797341818000,
+   "summary": "",
+   "topics": [
+    "lmi",
+    "jobs"
+   ],
+   "rank": 42,
+   "score": 43.5,
+   "region": "UK",
+   "outlets": 1
+  },
+  {
+   "id": "6ap9ym",
+   "title": "Outplacement Expert Sees Five-Fold Increase in Calls From Higher Education Sector Amid Challenging Climate",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM1p4N2QyS09jMFRCRk1TX2FGS2JEWjFDT2thaXdyZmpiZWFCeDRFWndCVEZ4eGtia3JnWmhrTHVsWTAwdDc0SlV0WXA2d19NSkpsWmhIMl95akpMUHZlSmE2QWNxU3FCOWt0UE1aODNSaUxsYUgyU25lQ3VvcVpkclNXcTFzeTFDY3dUakItQTlxWmFYQjRHcVliLXR3VjJ0bkFmcFVPd3lRRVRjcmExUS1RbEFkODRQNThGRWtMTEFlTVJBSHFN?oc=5",
+   "site": "hrnews.co.uk",
+   "source": "HR News",
+   "via": "google",
+   "published": 1797346971000,
+   "summary": "",
+   "topics": [
+    "he"
+   ],
+   "rank": 43,
+   "score": 43,
+   "region": "UK",
+   "outlets": 1
+  },
+  {
+   "id": "rswslt",
+   "title": "UK universities lose 27,000 international students; Indian enrolments fall in 2025-26",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNkQzYzVjT3NEaWdlNG9BZ2hrVmhObkFzSWdVdjdIY0VwTVFOazJKb1JxQUJWalMxSXBUQk5RUlBvYmJRZG1RY0dGNDVueWN6UDVXVTdkckR4Q0tsOXRuTDNpQ25MdWQ0MzlGekJYYWJBQ2t0T1lSWmotYkdqTktsZW9MdEFoSmRET3FqUkdpdll4dXN6RkZiTW9nSGZtRkxnNVAtY1BGT3hxaVY5bm1US2MtOVZqN0t4SDM5SER5X0NubVdNSFd5NEk0UzRMNVB3MS1VNTFFeWdvMnhaTm5QVNIB5gFBVV95cUxQenFTZk5zQVMzVnNRenc3LTdGWW93Q1JhVXJaM1R4dFc4YUxQc3JTZVZ3OENzazVpMnVJUVp5ZEstWlJuVEt2VmhNUTlMbXVQdUg4dXhXMGE1LUVpNWJqV0NkQWZKV3JuTDRGa0FseEVuUDhuMk9FUDZFOWZpdkpzTWRKRGpDMnIxRExVYVRPVFl4SFVHdlo3RE5fOGVsQUlEaU93OThQcGhQNVFJVHg0c2ZjbVByTTdNRXNTVkhsV0ZSRFlxMk10VVI5ZENIZko4clc0VXZsSWNlS3ltSEU2ZmZRNU52dw?oc=5",
+   "site": "economictimes.com",
+   "source": "The Economic Times",
+   "via": "google",
+   "published": 1797406098000,
+   "summary": "",
+   "topics": [
+    "he"
+   ],
+   "rank": 44,
+   "score": 42.9,
+   "region": "UK",
+   "outlets": 1
+  },
+  {
+   "id": "1yujo44",
+   "title": "UK workers head into 2027 facing falling real wages and fewer job opportunities",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTUV5ajg3X21mNUpRY2k0TUY5NkE5SHpjSS1XSWZBNnlHa0MxNE9YZUh2c0hpQi1CTHJxRWRDNFhFNnYyWHRDQ0FWa2IyZVR0aDBUd3o1dDZOV2JSYVBBcjBSakpkWFNlc0dUVmdvLWdDNVdVOGN0cW9XdUdpaWxLQW44cw?oc=5",
+   "site": "lancaster.ac.uk",
+   "source": "Lancaster University",
+   "via": "google",
+   "published": 1797319800000,
+   "summary": "",
+   "topics": [
+    "lmi",
+    "he"
+   ],
+   "rank": 45,
+   "score": 40.9,
+   "region": "UK",
+   "outlets": 1
+  },
+  {
+   "id": "1doipuu",
+   "title": "UK state pension may be too low due to pay data errors",
+   "url": "https://www.ft.com/content/b6ecc1ef-71db-4ef8-8a90-401f9779d58a?syn-25a6b1a6=1",
    "site": "ft.com",
    "source": "Financial Times",
    "via": "feed",
-   "published": 1797310828000,
-   "summary": "Mayors will need to tap private sector experience once extra powers are decentralised, say the CBI and incoming Number 10 North adviser",
+   "published": 1797340824000,
+   "summary": "ONS discloses possible ‘small understatement of recent earnings growth’, which means next April’s increase could be £26 a year lower than it should have been",
    "topics": [
-    "skills"
+    "lmi"
    ],
-   "rank": 35,
-   "score": 45.4,
+   "rank": 46,
+   "score": 39.3,
    "region": "UK",
    "outlets": 1
-  },
-  {
-   "id": "gkdzc8",
-   "title": "Aberystwyth University staff could strike over job cuts",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa0U3ZzBPOURPYko2OXlhZFZRUTZfSFZDUTl5YjJGNTVQZjRTQ3JGUldNRURkSERURmZRQWtGaG5nTDRFNElBQnR1OF9ReFFyUEZsOXBCQVZKRF9rVU5nR19FMTlYUko1MFBrZGF1bUFUcVZPaGgtY0hnZXBIa25hUkJxSUxic2VhTFpMN2VlV0ZIT21JRTB6RDJPQm51SVlq?oc=5",
-   "site": "cambrian-news.co.uk",
-   "source": "Cambrian News",
-   "via": "google",
-   "published": 1797248149000,
-   "summary": "",
-   "topics": [
-    "jobs",
-    "he"
-   ],
-   "rank": 36,
-   "score": 45.2,
-   "region": "UK",
-   "outlets": 1
-  },
-  {
-   "id": "1166mrj",
-   "title": "Trump administration and federal worker unions reach settlement over DOGE cuts",
-   "url": "https://www.nbcnews.com/politics/doge/trump-administration-federal-unions-reach-deal-doge-cuts-rcna614566",
-   "site": "nbcnews.com",
-   "source": "NBC News",
-   "via": "feed",
-   "published": 1797283251000,
-   "summary": "The parties in a landmark lawsuit over federal workers who were forced out of their jobs by the Trump administration have reached a settlement agreement.",
-   "topics": [
-    "jobs"
-   ],
-   "rank": 37,
-   "score": 43.2,
-   "region": "US",
-   "outlets": 1
-  },
-  {
-   "id": "1b25h3g",
-   "title": "More than 2,000 graduates set to celebrate in Southampton",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGgwZVVNU1drR3hERlA2ckx0NGROZkI1akVBdF9DV1pieHZIbFpzdVNVVldmclctMTczLS1sYk5tS0x4bF91LW1QbVVuYWg2TE5SU3JmQk9XX3JkOF9uUDVvMER1dVNQa2dLRk94cHpGRWlzeGY2WmExNWo2cGN3emtrVXNhQkd5dmdRVGdkS1o0THd4a3otYnNsOHIzdw?oc=5",
-   "site": "dailyecho.co.uk",
-   "source": "Daily Echo",
-   "via": "google",
-   "published": 1797305400000,
-   "summary": "",
-   "topics": [
-    "he"
-   ],
-   "rank": 38,
-   "score": 42.8,
-   "region": "UK",
-   "outlets": 1
-  },
-  {
-   "id": "1qcq9ms",
-   "title": "Supreme Court lets stand Texas, Louisiana laws on Ten Commandments in public schools",
-   "url": "https://www.washingtonpost.com/politics/2026/12/14/supreme-court-declines-challenge-ten-commandments-classrooms/",
-   "site": "washingtonpost.com",
-   "source": "The Washington Post",
-   "via": "feed",
-   "published": 1797273989000,
-   "summary": "The justices declined to hear a challenge by parents from several faiths to laws mandating the religious text be posted in classrooms.",
-   "topics": [
-    "schools"
-   ],
-   "rank": 39,
-   "score": 42.1,
-   "region": "US",
-   "outlets": 4
   },
   {
    "id": "1ebxopz",
@@ -711,78 +818,8 @@
     "enterprise",
     "early"
    ],
-   "rank": 40,
-   "score": 41.5,
-   "region": "other",
-   "outlets": 1
-  },
-  {
-   "id": "1mee438",
-   "title": "Llandudno students fly the flag for Wales at UK Young Enterprise finals",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVjB6MGJCZ0pMZkFmTE94WW9yYlExOW1ydzY4c2wza3pqek05S2Q3U091cE9MYVpxbnpnZnhLZDFrWkRsOUtxcjRueTdkZkRtYTJOMTA0WXBoMXRPSXlZSFlySUJZUU82d2NrOGlvTDZXTHVISFFJekV5dTRpQVhrakNIRzExeUpIdnNraG5EUldVWVB5X1R6bVVoUmxvNmduSTVmWTRVZHF0OWstTEsyVw?oc=5",
-   "site": "herald.wales",
-   "source": "Herald.Wales",
-   "via": "google",
-   "published": 1797250074000,
-   "summary": "",
-   "topics": [
-    "enterprise"
-   ],
-   "rank": 41,
-   "score": 41.4,
-   "region": "UK",
-   "outlets": 1
-  },
-  {
-   "id": "dmvftc",
-   "title": "Corby firm expands apprenticeship programme",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYUg4WWtlVUJyeXNwcko2VGljY0pDRUVueklEV2U3Ujg4emRCU25IN1Vjam4yX0VhSTlkVXk0WFF1OTZTdnQ5WTRrcWZCNUJ6Y0NUWmZBcFp6aFR4eHE4YlBmX1IxdjJhSFB5X2tHdEtWZEJ6TWJQNExlXzJ5WWFhTm1rZkQ5R2s4b21WOUxheEItN3h6UEtuTmZWZ3Y1dkpX?oc=5",
-   "site": "northantstelegraph.co.uk",
-   "source": "Northamptonshire Telegraph",
-   "via": "google",
-   "published": 1797266160000,
-   "summary": "",
-   "topics": [
-    "apprenticeships"
-   ],
-   "rank": 42,
-   "score": 38.2,
-   "region": "UK",
-   "outlets": 1
-  },
-  {
-   "id": "ut4asl",
-   "title": "Taunton apprenticeship evening to help students plan their next steps",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNmpWeTNpZFNLYmFrWGptcThxWks5V09oZjFVaVdtMUVLWGdackRsVHBTUEx3MDZuUndhWWtGUGlqYkk2WTZLM2NGVUl4dFEzMUpjbnozbURzR1g5MF9Fbkw3d09JSU9sWkx6Z2xsemMwVnkyOFdqSGNtdTI0ODFhb0UwUk5MUmpDcHZNMnBYSFVLemhjTkFpeWJoa2ZHZWZpZVJndGI2M3BQX3c?oc=5",
-   "site": "somersetcountygazette.co.uk",
-   "source": "Somerset County Gazette",
-   "via": "google",
-   "published": 1797224400000,
-   "summary": "",
-   "topics": [
-    "apprenticeships"
-   ],
-   "rank": 43,
-   "score": 38.1,
-   "region": "UK",
-   "outlets": 1
-  },
-  {
-   "id": "1fcib4k",
-   "title": "University of Phoenix Publishes White Paper on AI-Era Careers",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUWJOeE1tbGdCUFJoUUtIRno2a0d6cXpFYlprTkZSMC0xTVNuMGdlejZBM2xWRGdxb2NqMnUyR05pY2RvM09ha0dSTWhuVUNWTGNwQ2pHSFZZbXp2cmFKektHVjhOWVFWRTdwZVZIRjVuUUY2RjBIUkpTdjFQMllReVZCQ193QjFnV1E?oc=5",
-   "site": "miragenews.com",
-   "source": "Mirage News",
-   "via": "google",
-   "published": 1797288720000,
-   "summary": "",
-   "topics": [
-    "ai",
-    "he",
-    "policy"
-   ],
-   "rank": 44,
-   "score": 36.8,
+   "rank": 47,
+   "score": 34.4,
    "region": "other",
    "outlets": 1
   }
@@ -792,14 +829,14 @@
    "name": "BBC News",
    "ok": true,
    "via": "feed",
-   "count": 7,
+   "count": 11,
    "error": ""
   },
   {
    "name": "The Guardian",
    "ok": true,
    "via": "feed",
-   "count": 20,
+   "count": 17,
    "error": ""
   },
   {
@@ -813,7 +850,7 @@
    "name": "Financial Times",
    "ok": true,
    "via": "feed",
-   "count": 5,
+   "count": 8,
    "error": ""
   },
   {
@@ -827,14 +864,14 @@
    "name": "The Times",
    "ok": true,
    "via": "google",
-   "count": 7,
+   "count": 5,
    "error": ""
   },
   {
    "name": "The Mirror",
    "ok": true,
    "via": "feed",
-   "count": 2,
+   "count": 3,
    "error": ""
   },
   {
@@ -848,7 +885,7 @@
    "name": "The Washington Post",
    "ok": true,
    "via": "feed",
-   "count": 3,
+   "count": 5,
    "error": ""
   },
   {
@@ -862,56 +899,56 @@
    "name": "The New York Times",
    "ok": true,
    "via": "feed",
-   "count": 8,
+   "count": 6,
    "error": ""
   },
   {
    "name": "The Boston Globe",
    "ok": true,
    "via": "feed",
-   "count": 8,
+   "count": 7,
    "error": ""
   },
   {
    "name": "Novara Media",
-   "ok": false,
-   "via": "none",
-   "count": 0,
-   "error": "google: HTTP 429"
-  },
-  {
-   "name": "Spiked",
    "ok": true,
    "via": "feed",
    "count": 2,
    "error": ""
   },
   {
+   "name": "Spiked",
+   "ok": true,
+   "via": "feed",
+   "count": 1,
+   "error": ""
+  },
+  {
    "name": "Sydney Morning Herald",
    "ok": true,
    "via": "feed",
-   "count": 3,
+   "count": 5,
    "error": ""
   },
   {
    "name": "FE News",
    "ok": true,
    "via": "feed",
-   "count": 14,
+   "count": 25,
    "error": ""
   },
   {
    "name": "FE Week",
-   "ok": false,
-   "via": "none",
-   "count": 0,
-   "error": "feweek.co.uk: HTTP 403; google: HTTP 429"
+   "ok": true,
+   "via": "google",
+   "count": 6,
+   "error": ""
   },
   {
    "name": "Schools Week",
    "ok": true,
    "via": "google",
-   "count": 1,
+   "count": 6,
    "error": ""
   },
   {
@@ -925,14 +962,14 @@
    "name": "Wonkhe",
    "ok": true,
    "via": "feed",
-   "count": 5,
+   "count": 8,
    "error": ""
   },
   {
    "name": "HEPI",
    "ok": true,
    "via": "feed",
-   "count": 2,
+   "count": 3,
    "error": ""
   },
   {
@@ -974,7 +1011,7 @@
    "name": "Google: FE",
    "ok": true,
    "via": "google",
-   "count": 20,
+   "count": 19,
    "error": ""
   },
   {
@@ -1000,10 +1037,10 @@
   },
   {
    "name": "Google: Careers Sector",
-   "ok": false,
+   "ok": true,
    "via": "google",
    "count": 0,
-   "error": "HTTP 429"
+   "error": ""
   },
   {
    "name": "Google: Labour Market Intelligence",
@@ -1023,7 +1060,7 @@
    "name": "Google: Enterprise",
    "ok": true,
    "via": "google",
-   "count": 9,
+   "count": 14,
    "error": ""
   }
  ]
